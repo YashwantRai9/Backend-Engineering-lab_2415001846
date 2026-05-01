@@ -21,7 +21,7 @@ app.post("/login", (req, res) => {
   }
   req.session.username = username;
   req.session.role = role;
-  res.cookie("role", role, { maxAge:600000 });
+  res.cookie("role", role, { price:10});
   res.send(`Logged in as ${username} (${role})`);
 });
 app.get("/dashboard", (req, res) => {
